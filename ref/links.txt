@@ -1,0 +1,7 @@
+H1 https://doi.org/10.1016/j.ijinfomgt.2020.102098
+H3 https://doi.org/10.1057/s41599-024-02760-9?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle
+H4 https://doi.org/10.1016/j.jjimei.2022.100065
+H5 https://doi.org/10.1108/00242531111100577
+H7 https://doi.org/10.1126/sciadv.aau4586
+H6 https://doi.org/10.1007/s10916-021-01785-w
+Supporting model https://doi.org/10.1186/s40359-024-02316-1

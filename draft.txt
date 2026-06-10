@@ -1,0 +1,92 @@
+I. Introduction
+The rapid growth of social media has significantly transformed how individuals access, evaluate, and share information. Platforms such as Instagram, Twitter, and TikTok have become primary sources of news and knowledge, allowing users to consume and disseminate information in real time. While this accessibility offers many benefits, it also introduces challenges, particularly in the spread of misinformation.
+
+Misinformation, defined as false or misleading information shared without proper verification, has become increasingly prevalent in digital environments. Due to the speed and scale at which information spreads on social media, users are often exposed to conflicting or inaccurate content. This situation raises concerns about how individuals perceive information credibility, form trust, and decide whether to share information with others.
+
+In this context, individual differences in evaluating information become critical. Information literacy plays an important role in enabling users to assess the accuracy and reliability of information. Individuals with higher levels of information literacy are expected to be more capable of verifying information before trusting or sharing it. However, frequent exposure to misinformation may still influence users’ perception and trust, even among those with adequate evaluation skills.
+
+In addition to information literacy and exposure to misinformation, perceived credibility is another important factor influencing trust. Information that appears reliable, supported by credible sources, or presented convincingly is more likely to be trusted by users. Trust, in turn, plays a central role in shaping individuals’ attitudes toward information and their willingness to share it.
+
+Furthermore, social influence also affects how users interact with information. Individuals are often influenced by their peers, social networks, and trending content, which can shape their attitudes toward sharing information. As a result, information sharing behavior is not only driven by personal evaluation but also by external social factors.
+
+Given these conditions, it is important to understand how these factors interact to influence information sharing behavior. This study focuses on examining the relationships between information literacy, exposure to misinformation, perceived credibility, trust in online information, attitude toward sharing, social influence, and information sharing intention.
+
+
+II. Literature Overview
+2.1 Information literacy refers to an individual’s ability to identify, evaluate, and effectively use information. In the digital era, where vast amounts of information are easily accessible, individuals must be capable of critically assessing the reliability and accuracy of online content. Information literacy includes skills such as verifying information from multiple sources, identifying misleading content, and evaluating credibility before forming trust.
+
+Previous studies indicate that individuals with higher levels of information literacy are better equipped to distinguish between accurate and misleading information, which influences how they perceive and trust information encountered online.
+
+2.2 Exposure to misinformation refers to the extent to which individuals encounter false, misleading, or inaccurate information in online environments. Social media platforms often facilitate rapid information dissemination, which increases the likelihood of users being exposed to unverified or conflicting information.
+
+Frequent exposure to misinformation can affect individuals’ perception of information accuracy and influence their decision-making process. Studies on information behavior suggest that repeated exposure to misleading content may lead to distorted beliefs and influence trust in online information.
+
+2.3 Perceived credibility refers to an individual’s assessment of the reliability and trustworthiness of information. In online contexts, credibility is often evaluated based on factors such as source reputation, content quality, and supporting evidence.
+
+Information that is perceived as credible is more likely to be trusted and accepted by users. Prior research shows that credibility plays a crucial role in shaping trust, as individuals rely on perceived reliability when evaluating information.
+
+2.4 Trust in online information refers to the degree to which individuals believe that information obtained from online sources is reliable and accurate. Trust is a central factor influencing how individuals respond to information, including whether they accept, reject, or share it.
+
+Higher levels of trust are associated with greater confidence in information, which can influence attitudes and subsequent behavioral intentions.
+
+2.5 Attitude toward sharing refers to an individual’s overall evaluation of the act of sharing information online. This attitude can be positive or negative depending on the individual’s perception of the value, reliability, and impact of the information.
+
+A positive attitude toward sharing increases the likelihood that individuals will engage in information dissemination behavior.
+
+2.6 Social influence refers to the extent to which individuals are affected by the opinions, behaviors, and expectations of others. In online environments, users are often influenced by peers, trends, and social networks.
+
+Social influence plays a significant role in shaping individuals’ attitudes and behaviors, as individuals tend to follow norms and actions observed within their social environment.
+
+2.7 Information sharing intention refers to an individual’s willingness to share information with others through online platforms. This intention is influenced by various internal and external factors, including attitudes, trust, and social influence.
+
+Understanding the factors that influence sharing intention is important in explaining how information spreads within digital environments.
+
+This study proposes that information literacy, exposure to misinformation, and perceived credibility play important roles in shaping trust in online information. Individuals with higher information literacy are expected to better evaluate and verify information, leading to stronger trust, while exposure to misinformation may distort perception and influence trust negatively. In addition, information that is perceived as credible is more likely to be trusted by users.
+
+Furthermore, trust in online information and social influence are expected to shape individuals’ attitudes toward sharing information. Higher levels of trust may lead to more positive attitudes, while social influence from peers and online communities may also affect how individuals perceive and engage with information. These attitudes are then expected to influence individuals’ intention to share information. Additionally, exposure to misinformation may directly affect information sharing intention, as users may share information without proper verification.
+
+III. Research Methodology
+3.1 Research Design
+This study adopts a quantitative research approach using a survey-based method to examine the relationships between information literacy, exposure to misinformation, perceived credibility, trust in online information, attitude toward sharing, social influence, and information sharing intention. The quantitative approach is selected to allow statistical analysis of the relationships between variables and to test the proposed hypotheses.
+
+The research design is explanatory in nature, as it aims to analyze causal relationships between constructs using Structural Equation Modeling (SEM). The SEM approach enables the evaluation of both measurement and structural models simultaneously.
+
+3.2 Population and Sample
+The population of this study consists of social media users who actively engage with online information. Given the widespread use of social media, the target respondents include students and general users who frequently access digital content.
+
+This study employs a non-probability sampling method, specifically convenience sampling, where respondents are selected based on accessibility and willingness to participate. This approach is appropriate due to time constraints and the exploratory nature of the study.
+
+The expected sample size follows general SEM guidelines, which recommend a minimum of 100 respondents to ensure reliable statistical analysis.
+
+3.3 Data Collection Method
+Data for this study are collected through a structured questionnaire distributed online using Google Forms. The questionnaire consists of multiple items designed to measure each construct in the research model, including:
+1. Information Literacy (IL)
+2. Exposure to Misinformation (EM)
+3. Perceived Credibility (PC)
+4. Trust in Online Information (TR)
+5. Attitude Toward Sharing (AT)
+6. Social Influence (SO)
+7. Information Sharing Intention (SI)
+
+All items are measured using a 5-point Likert scale. The questionnaire is designed based on previously validated instruments and adapted to fit the context of social media usage.
+
+Prior to participation, respondents are provided with a brief explanation of the study and informed consent, ensuring voluntary participation and confidentiality of responses.
+
+3.4 Data Analysis Method
+The collected data are analyzed using Structural Equation Modeling (SEM) with the SmartPLS software. This method is selected due to its ability to handle complex models and its suitability for exploratory research. The analysis is conducted in two stages:
+
+3.4.1 Measurement Model Evaluation
+The measurement model is assessed to evaluate the validity and reliability of the constructs using the following criteria:
+
+Convergent Validity: Assessed using factor loadings and Average Variance Extracted (AVE), where values should exceed 0.5
+Reliability: Measured using Composite Reliability
+Discriminant Validity: Evaluated using the Fornell-Larcker criterion and cross-loadings
+
+3.4.2 Structural Model Evaluation
+he structural model is evaluated to test the proposed hypotheses using:
+
+Path Coefficients: To determine the strength and direction of relationships between variables
+t-statistics and p-values: To assess the significance of each hypothesis
+R² (Coefficient of Determination): To measure the explanatory power of the model
+
+Hypothesis testing is conducted based on the significance level (p < 0.05), where hypotheses are accepted if the relationships between variables are statistically significant.
